@@ -1,0 +1,33 @@
+{
+  "id": "readeck",
+  "recipe": "readeck-v1",
+  "version": "0.23.6.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-readeck#readme",
+  "official": "https://codeberg.org/readeck/readeck",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Readeck",
+      "auth": "Readeck contributors",
+      "descript": "Save articles and bookmarks to your NAS to organize and read them later.",
+      "important": "Open port 18795 on a trusted network and create the initial administrator account.",
+      "release_note": "Initial TOS package for Readeck 0.23.6."
+    },
+    "zh-cn": {
+      "name": "Readeck",
+      "auth": "Readeck contributors",
+      "descript": "在 NAS 上收藏网页和文章，整理后随时阅读。",
+      "important": "请在可信网络打开 18795 端口，并创建初始管理员账号。",
+      "release_note": "首次发布 Readeck 0.23.6 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Readeck",
+      "auth": "Readeck contributors",
+      "descript": "在 NAS 上收藏網頁及文章，整理後隨時閱讀。",
+      "important": "請在受信任的網絡開啟連接埠 18795，並建立初始管理員帳戶。",
+      "release_note": "首次發佈 Readeck 0.23.6 的 TOS 安裝套件。"
+    }
+  }
+}
