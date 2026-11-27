@@ -10,6 +10,6 @@ Readeck 把网页收藏、文章副本和阅读进度存到 NAS。此安装包�
 
 ## 数据与备份
 
-容器使用挂载到 `/readeck` 的 Docker 数据卷保存配置、账号和已保存的内容。停止应用后备份整个数据卷。重建容器时继续使用原数据卷。
+TOS 应用数据目录挂载到容器内的 `/readeck`，用来保存配置、账号和已收藏内容。停止应用后备份整个数据目录。重建容器时继续使用同一数据目录。
 
-[上游项目](https://codeberg.org/readeck/readeck) · [项目网站](https://readeck.org/) · [TOS 安装包](https://github.com/LuYifei-TOS-Apps/tos-readeck/releases)
+[隐私政策](PRIVACY.md) · [上游项目](https://codeberg.org/readeck/readeck) · [项目网站](https://readeck.org/) · [TOS 安装包](https://github.com/LuYifei-TOS-Apps/tos-readeck/releases)
